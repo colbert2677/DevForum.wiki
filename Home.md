@@ -1,0 +1,1 @@
+Hi. This is the Wiki home page.
